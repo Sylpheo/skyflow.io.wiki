@@ -16,6 +16,8 @@
 
 * Parse the JSON to get the parameters (for example an email address)
 * Query Salesforce for details about this contact
+	        $resultSalesforce = $this->getSalesforce()->getData()->query('SELECT Name FROM Contact...');
+
 * Trigger anything on your side
 
 ### Want to do more? 
