@@ -11,4 +11,4 @@ Then Skyflow provides a framework to setup Flows that would use a library of ser
 * [Wave](https://github.com/Sylpheo/skyflow.io/wiki/Wave-Addon)
 * [ExactTarget](https://github.com/Sylpheo/skyflow.io/wiki/ExactTarget-Addon)
 
-### [https://github.com/Sylpheo/skyflow.io/wiki/Create-your-first-flow](>> Create your first flow)
+### [>>Create your first Flow](https://github.com/Sylpheo/skyflow.io/wiki/Create-your-first-flow)
