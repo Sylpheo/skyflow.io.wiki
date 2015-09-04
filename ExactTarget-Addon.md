@@ -8,3 +8,14 @@ retrieveCreateSubscriber();
 sendTriggeredSend($trigger);
 retrieveSubscriber();
 upsert($props, $attributes);_
+
+### Example
+
+            $exacttarget = $this->app['exacttarget'];
+            $myclient = $exacttarget->client;
+            $responseSub = $exacttarget->retrieveSubscriber();
+            $props = array('EmailAddress' => $email, 'SubscriberKey' => $email);
+            $attributes = array('LastName' => $lastName, 'FirstName' => $firstName);
+            $upsert = $exacttarget->upsertSubscriber($props, $attributes);
+            $trigger = 'merci_wave';
+            $results = $exacttarget->sendTriggeredSend($trigger);
