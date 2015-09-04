@@ -12,3 +12,9 @@ Then Skyflow provides a framework to setup Flows that would use a library of ser
 * [ExactTarget](https://github.com/Sylpheo/skyflow.io/wiki/ExactTarget-Addon)
 
 ### [>>Create your first Flow](https://github.com/Sylpheo/skyflow.io/wiki/Create-your-first-flow)
+
+## Skyflow Events API
+Skyflow lets you setup Events mapped to your Flows.
+This generates an external API for objects or external apps to push events without authentication.
+
+### [>>More about the Event API](https://github.com/Sylpheo/skyflow.io/wiki/event)
