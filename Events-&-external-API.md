@@ -23,3 +23,6 @@ Body:
 	}
 
 This JSON will be catched by the implemented Flow method "event($jsonData)"
+
+## How to test?
+Use a tool like [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop?hl=en)
