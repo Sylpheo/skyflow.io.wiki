@@ -9,7 +9,7 @@ sendTriggeredSend($trigger);
 retrieveSubscriber();
 upsert($props, $attributes);_
 
-### Example
+### Example: Add a subscriber & trigger an email
 
             $exacttarget = $this->app['exacttarget'];
             $myclient = $exacttarget->client;
@@ -17,5 +17,5 @@ upsert($props, $attributes);_
             $props = array('EmailAddress' => $email, 'SubscriberKey' => $email);
             $attributes = array('LastName' => $lastName, 'FirstName' => $firstName);
             $upsert = $exacttarget->upsertSubscriber($props, $attributes);
-            $trigger = 'merci_wave';
+            $trigger = 'merci';
             $results = $exacttarget->sendTriggeredSend($trigger);
