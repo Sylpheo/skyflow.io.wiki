@@ -8,8 +8,15 @@
 
 ## Get some data back from Salesforce
 * In your Flow php script implement the event($jsonData) method
+
+		public function event($jsonData)
+	    {
+	        //use the JSON
+	    }
+
 * Parse the JSON to get the parameters (for example an email address)
 * Query Salesforce for details about this contact
+* Trigger anything on your side
 
 ### Want to do more? 
 [Use ExactTarget to trigger newsletter subscription](https://github.com/Sylpheo/skyflow.io/wiki/%23Use_case_2-Trigger-on-ExactTarget)
