@@ -6,4 +6,7 @@ In your Flow class you can query Wave data using SAQL language.
             . 'q = foreach q generate FirstName as FirstName, LastName as LastName'
         );`
 
-Checkout the SAQL reference guide: [https://developer.salesforce.com/docs/atlas.en-us.bi_dev_guide_eql.meta/bi_dev_guide_eql/](https://developer.salesforce.com/docs/atlas.en-us.bi_dev_guide_eql.meta/bi_dev_guide_eql/)
+[>> How to create a flow](https://github.com/Sylpheo/skyflow.io/wiki/Create-your-first-flow)
+
+[>> SAQL reference guide](https://developer.salesforce.com/docs/atlas.en-us.bi_dev_guide_eql.meta/bi_dev_guide_eql/)
+
