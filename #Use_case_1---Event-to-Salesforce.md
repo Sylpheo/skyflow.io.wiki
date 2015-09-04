@@ -12,4 +12,4 @@
 * Query Salesforce for details about this contact
 
 ### Want to do more? 
-Use ExactTarget to trigger newsletter subscription
+[Use ExactTarget to trigger newsletter subscription](https://github.com/Sylpheo/skyflow.io/wiki/%23Use_case_2-Trigger-on-ExactTarget)
