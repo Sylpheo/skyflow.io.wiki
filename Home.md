@@ -7,6 +7,6 @@ Each addon needs to be set up with credentials associated to the core concept of
 
 ## Skyflow developer library
 Then Skyflow provides a framework to setup Flows that would use a library of services and methods to connect these clouds.
-* Salesforce
-* Wave
-* ExactTarget
+* [Salesforce](https://github.com/Sylpheo/skyflow.io/wiki/Salesforce-Addon)
+* [Wave](https://github.com/Sylpheo/skyflow.io/wiki/Wave-Addon)
+* [ExactTarget](https://github.com/Sylpheo/skyflow.io/wiki/ExactTarget-Addon)
