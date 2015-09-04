@@ -1,4 +1,12 @@
 Welcome to the skyflow.io wiki!
 
-Here is the documentation for our first addons:
+## Skyflow Console
+Skyflow is composed of a console UI that will help you manage addons / connections to different authenticated Clouds such as Salesforce, Wave and ExactTarget.
 
+Each addon needs to be set up with credentials associated to the core concept of "Connected Apps" for Salesforce and Wave especially. So first you'll need to create a connected app, here is the process: https://help.salesforce.com/apex/HTViewHelpDoc?id=connected_app_create.htm&language=en_US
+
+## Skyflow developer library
+Then Skyflow provides a framework to setup Flows that would use a library of services and methods to connect these clouds.
+* Salesforce
+* Wave
+* ExactTarget
