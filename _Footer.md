@@ -1,0 +1,1 @@
+### [>> Learn more about Heroku Connect](https://www.heroku.com/connect)
