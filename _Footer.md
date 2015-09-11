@@ -1,1 +1,0 @@
-![](https://d3k90kvix375hb.cloudfront.net/assets/connect/connect-logo-d262e71cd13d8e7ace26f0e59ebfd21f.png)
