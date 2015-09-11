@@ -15,4 +15,4 @@ The flow mapped to these events would need:
 The intensity of calls will be very high. Heroku is great to scale on-demand. And then the driver data would not be checked via Salesforce addon / API, but directly into a Heroku postgreSQL database synchronized with Salesforce via Heroku Connect. 
 
 
-### [Learn more about Heroku Connect](https://www.heroku.com/connect)
+### [>> Learn more about Heroku Connect](https://www.heroku.com/connect)
